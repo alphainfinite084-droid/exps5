@@ -1,1 +1,21 @@
+cd /c/405
+mkdir exp5t
+cd exp5t
 
+git clone https://github.com/alphainfinite084-droid/exps5.git
+cd exps5
+
+echo "f2" > f2.txt
+git add .
+git commit -m "f2 commit"
+
+git branch mybranch
+git switch mybranch
+
+git fetch origin
+git log --oneline --graph --all
+
+git rebase origin/main
+
+git log --oneline --graph --all
+ls
